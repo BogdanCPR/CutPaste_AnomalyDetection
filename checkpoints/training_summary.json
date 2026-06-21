@@ -1,0 +1,44 @@
+{
+  "models": {
+    "bottle": "checkpoints/main_bottle.pt",
+    "grid": "checkpoints/main_grid.pt",
+    "carpet": "checkpoints/main_carpet.pt",
+    "screw": "checkpoints/main_screw.pt"
+  },
+  "patch_models": {
+    "carpet": "checkpoints/patch_carpet.pt",
+    "screw": "checkpoints/patch_screw.pt"
+  },
+  "ablation": {
+    "augtype": {
+      "screw": {
+        "Cutout-zero": 0.08874769419963108,
+        "Cutout-mean": 0.1477761836441894,
+        "CutPaste": 0.5117852018856323
+      }
+    },
+    "jitter": {
+      "screw": {
+        "0.0": 0.7536380405820865,
+        "0.1": 0.7915556466489034,
+        "0.2": 0.8065177290428367,
+        "0.3": 0.7821274851403976
+      }
+    },
+    "area": {
+      "screw": {
+        "0.1": 0.7435949989752,
+        "0.15": 0.8618569378971102,
+        "0.2": 0.763271162123386,
+        "0.3": 0.8114367698298832
+      }
+    }
+  },
+  "convergence": null,
+  "histories_keys": [
+    "bottle",
+    "grid",
+    "carpet",
+    "screw"
+  ]
+}
